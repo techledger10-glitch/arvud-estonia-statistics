@@ -1,0 +1,31 @@
+@media (max-width: 1020px) {
+  .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .chart-grid { grid-template-columns: 1fr; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 390px) {
+  .wrap { width: calc(100% - 32px); }
+  .masthead { align-items: flex-start; flex-direction: column; gap: 2px; padding-block: 14px; }
+  .site-nav ul { gap: 2px 16px; }
+  .site-nav a { font-size: 0.88rem; min-height: 40px; padding: 9px 0; }
+  .hero { padding: 56px 0 48px; }
+  h1 { font-size: 2.65rem; }
+  .page-head { padding: 40px 0 26px; margin-bottom: 30px; }
+  .section { margin-bottom: 42px; }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .tile { min-height: 172px; padding: 15px 13px 11px; }
+  .tile-label { font-size: 0.7rem; }
+  .tile-value { font-size: 1.42rem; }
+  .chart-card { padding: 14px; }
+  .chart-box { aspect-ratio: 2.2 / 1; max-height: 250px; }
+  .chart-actions { justify-content: flex-start; }
+  .chip-button { min-height: 40px; }
+  .stat-grid { grid-template-columns: 1fr; }
+  .catalogue-tools { align-items: stretch; flex-direction: column; }
+  .catalogue-tools .input, .catalogue-tools .select, .catalogue-tools .button { width: 100%; }
+  table { min-width: 620px; }
+  .footer-nav { grid-template-columns: 1fr; }
+}
