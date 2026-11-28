@@ -5,9 +5,9 @@ Indicators series for Estonia — population, economy, work, living standards an
 peer series for Latvia, Lithuania, Finland, Sweden and the European Union, across nine pages and a
 detail page for every indicator.
 
-[![make.fun bounty](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounties/best-national-statistics-site-20261126-0539)
-[![make.fun rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/techledger10-glitch/arvud-estonia-statistics/rank.svg)](https://make.fun/bounties/best-national-statistics-site-20261126-0539)
-[![make.fun reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/techledger10-glitch/arvud-estonia-statistics/reward.svg)](https://make.fun/bounties/best-national-statistics-site-20261126-0539)
+[![make.fun bounty](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/techledger10-glitch/arvud-estonia-statistics/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/techledger10-glitch/arvud-estonia-statistics/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 ## What the site shows
 

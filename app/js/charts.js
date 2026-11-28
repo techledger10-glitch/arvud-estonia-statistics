@@ -1,5 +1,5 @@
 import { escapeHtml } from './ui.js';
-import { axisValue } from './format.js';
+import { axisValue, compact } from './format.js';
 import { points, sliceFrom, latest, extent } from './series.js';
 
 const W = 720;
@@ -148,6 +148,7 @@ export function rangeFor(indicator, range) {
 }
 
 function formatEnd(value, digits) {
+  if (Math.abs(value) >= 1e5) return compact(value, 1);
   return new Intl.NumberFormat('en-GB', { maximumFractionDigits: digits }).format(value);
 }
 
